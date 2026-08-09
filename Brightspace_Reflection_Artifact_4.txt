@@ -1,0 +1,14 @@
+Artifact 4 Reflection - Machine Learning Data Challenges
+
+For my fourth portfolio artifact, I selected the Data Challenge Scenarios activity because it demonstrates a different skill from my earlier artifacts: practical machine-learning problem solving under imperfect real-world data conditions. The activity required me to reason through missing healthcare data, extreme class imbalance in fraud detection, and data drift in a live recommendation system.
+
+Customization for the Audience:
+I redesigned the original chatbot interaction for technical hiring managers, ML/data teams, and engineering leaders. Instead of publishing a long transcript, I converted the conversation into a concise case study organized around diagnosis, decision criteria, validation, business trade-offs, and production monitoring. I also created a dedicated landing page so a visitor can understand the purpose and value of the artifact before opening the complete PDF.
+
+Lessons Learned:
+The strongest lesson was that a machine-learning problem should not be approached by immediately selecting a technique. In each scenario, the first step was understanding what was happening in the data and what outcome actually mattered. I also learned how misleading a familiar metric can be: 99.8% accuracy was nearly useless in the fraud scenario because the model missed most fraudulent transactions. The exercise reinforced the importance of precision, recall, F1, threshold selection, subgroup checks, validation design, and drift monitoring.
+
+Feedback and Revisions:
+The AI coach repeatedly challenged me to explain why I would choose one method over another. That feedback pushed me beyond surface-level answers. I added stronger validation ideas for imputation, including subgroup performance and masking known values; I framed fraud thresholds around business cost and customer experience; and I developed a hybrid approach to data-drift retraining using automated monitoring with human review and deployment guardrails. For the portfolio, I also applied the instructor's Workshop Five feedback by creating a separate landing page, adding a clear artifact-specific value proposition, explaining audience customization, and providing direct access to the finished artifact.
+
+Overall, this artifact represents growth from understanding individual ML techniques to reasoning about how those techniques should be selected, validated, monitored, and communicated in a production context.
